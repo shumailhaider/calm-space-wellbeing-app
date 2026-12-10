@@ -1,0 +1,6 @@
+# Uploaded images only. Refuse to serve anything that could run as code,
+# as a second line of defence (uploads are already renamed to .jpg/.png/.webp).
+<FilesMatch "\.(php|php\d|phtml|phar|pl|py|cgi|sh|html?|js|svg)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI

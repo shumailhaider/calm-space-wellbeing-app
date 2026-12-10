@@ -1,0 +1,9 @@
+# macOS clutter
+.DS_Store
+
+# Real database settings (contain a password). Use includes/config.example.php instead.
+includes/config.php
+
+# Images uploaded through the admin panel. Keep the folder's security file.
+assets/images/uploads/*
+!assets/images/uploads/.htaccess
